@@ -4,9 +4,7 @@ import { auth } from "./src/lib/auth.ts";
 
 export default defineConfig({
   srcDir: "src",
-  experimental: {
-    serverComponents: true,
-  },
+  serverComponents: true,
   migrations: {
     commands: [
       {
